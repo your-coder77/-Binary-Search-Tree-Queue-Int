@@ -1,0 +1,111 @@
+# 🌲 Binary Search Tree & Queue Integration Program
+
+This Java project integrates two foundational data structures — a **Binary Search Tree (BST)** and a **Queue** — into a single interactive application.  
+Users first build a binary search tree by entering 10 numbers, then selectively enqueue numbers **only if they exist in the BST**.  
+The program demonstrates deep understanding of **recursion, node linking, traversal algorithms, and data validation**.
+
+---
+
+## ✨ Key Features
+✅ Construct a **Binary Search Tree** using integer nodes  
+✅ Perform **in‑order**, **pre‑order**, and **post‑order** traversals  
+✅ Search for a number in the BST before enqueuing  
+✅ Implement a **Queue** using an array structure  
+✅ Support basic queue operations — `enqueue`, `dequeue`, and `print`  
+✅ Prevent invalid operations (like enqueueing nonexistent values or overfilling the queue)  
+
+---
+
+## 🧱 Project Structure
+BinarySearchTreeQueueProject/
+├── src/
+│ ├── BinarySearchTree.java
+│ ├── Node.java
+│ ├── Queue.java
+│ └── ProgramDemo.java
+└── README.md
+
+**Descriptions:**
+- **BinarySearchTree.java** → Implements BST logic (add node, search, and traversals)  
+- **Node.java** → Defines BST nodes with `left`, `right`, and `next` pointers  
+- **Queue.java** → Implements a fixed-size queue using an integer array  
+- **ProgramDemo.java** → Main interactive program that ties BST and Queue together  
+
+---
+
+## 🧩 Class Overview
+
+### 🟢 `BinarySearchTree`
+Handles all node management.
+- `addNode(int data)` — inserts integer data into the BST  
+- `inOrder()`, `preOrder()`, `postOrder()` — traverse and print recursively  
+- `containts(int target)` — searches for a specific value in the BST  
+
+### 🔵 `Queue`
+Implements a simple queue using an array.
+- `enQueue(int item)` — adds a number to the rear  
+- `dequeue()` — removes and returns the front item  
+- `printQueue()` — displays all elements in current queue  
+- Checks for **queue overflow** and **underflow**  
+
+### 🟣 `ProgramDemo`
+Acts as the driver / user interface.
+1️⃣ Accepts **10 integers** to populate the BST  
+2️⃣ Displays **traversal orders** (pre‑, in‑, post‑order)  
+3️⃣ Provides menu for **queue operations** (`enqueue`, `dequeue`, `print`, `quit`)  
+4️⃣ Validates that only existing BST values can be enqueued  
+
+---
+
+## 💻 Example Run
+
+Enter 10 numbers to a Binary Search Tree:
+12 5 8 3 15 18 1 20 9 7
+
+Numbers in pre-order:
+12 5 3 1 8 7 9 15 18 20
+
+Numbers in in-order:
+1 3 5 7 8 9 12 15 18 20
+
+Numbers in post-order:
+1 3 7 9 8 5 20 18 15 12
+
+Choose an operation: 'enqueue', 'dequeue', 'print', or 'quit'
+enqueue
+Enter a number to enqueue:
+9
+9 has been enqueued
+
+enqueue
+Enter a number to enqueue:
+11
+Invalid number, The number is not in the binary search tree.
+
+print
+[9]
+
+🧠 Concepts Demonstrated
+🔹 Binary Search Tree Insertion & Traversal
+🔹 Recursive Function Design
+🔹 Queue Operations (FIFO logic)
+🔹 Input Validation and Error Handling
+🔹 Integration of Multiple Data Structures
+🔹 Use of Loops, Switch Statements, and Conditionals
+
+💡 What I Learned
+Built and traversed a Binary Search Tree using recursion
+Implemented a Queue structure manually without libraries
+Validated relationships between data structures (a queue that checks elements existing in a BST)
+Refined my understanding of tree traversal algorithms and pointer references
+Practiced controlling program flow through user input and condition management
+📈 Future Enhancements
+🔹 Convert Queue to a circular queue for efficient space use
+🔹 Add graphical representation of the BST structure
+🔹 Implement a delete node function in the BST
+🔹 Allow queue elements to be printed in tree-traversal order
+
+🧑‍💻 Author
+John Delfin
+🎓 Sophomore Computer Science Student – Data Structures & Algorithms Course
+📅 Year: 2025
